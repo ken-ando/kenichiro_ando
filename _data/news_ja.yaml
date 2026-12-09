@@ -8,11 +8,6 @@
   detail:
     - publication_id: "jamit2026-medvlm"
 
-- date: "2026.07"
-  title: "日本語医療用視覚言語モデルに関する解説記事が月刊インナービジョンに掲載されました。"
-  detail:
-    - publication_id: "innervision2026-medvlm"
-
 - date: "2026.05"
   title: "共著論文がLREC2026で発表されました。"
   detail:

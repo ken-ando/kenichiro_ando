@@ -6,10 +6,6 @@
   title: "A first-author paper was presented at 日本医用画像工学会大会 (JAMIT2026)."
   detail:
     - publication_id: "jamit2026-medvlm"
-- date: "2026.07"
-  title: "An article on our Japanese medical vision-language model was published in 月刊インナービジョン."
-  detail:
-    - publication_id: "innervision2026-medvlm"
 - date: "2026.05"
   title: "A co-author paper was presented at LREC2026."
   detail:

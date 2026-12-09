@@ -21,12 +21,6 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2512.00773"
     en: y
 
-  - id: "innervision2026-medvlm"
-    title: "医療AIを加速させる技術の現状 3. 日本語に特化した医療用視覚言語モデルの開発"
-    authors: "安道健一郎"
-    venue: "月刊インナービジョン (2026)"
-    in_doc: y
-
   - id: "nlp2026-medvlm"
     title: "医療用⼤規模日本語視覚言語モデルの構築"
     authors: "安道健一郎, 黒瀬優介, 菊地智博, 牧元久樹, ⼩寺聡, ⼩林和馬, 合田和生, 村尾晃平, 吉田浩, 田村孝之, 合田憲人, 喜連川優, 原田達也"
