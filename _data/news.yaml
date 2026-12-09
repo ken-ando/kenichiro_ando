@@ -1,17 +1,33 @@
+- date: "2026.12"
+  title: "A first-author paper was accepted at AAAI 2027."
+  detail:
+    - publication_id: "aaai2027-citation"
+- date: "2026.07"
+  title: "A first-author paper was presented at 日本医用画像工学会大会 (JAMIT2026)."
+  detail:
+    - publication_id: "jamit2026-medvlm"
+- date: "2026.07"
+  title: "An article on our Japanese medical vision-language model was published in 月刊インナービジョン."
+  detail:
+    - publication_id: "innervision2026-medvlm"
 - date: "2026.05"
-  title: "A co-author paper will be presented at LREC2026."
-  detail: 
+  title: "A co-author paper was presented at LREC2026."
+  detail:
     - publication_id: "lrec2026-dejima"
 - date: "2026.03"
+  title: "Our Japanese medical vision-language model was reported in a newspaper."
+  detail:
+    - "- 東大など、日本語特化の医療用AI 画像に基づき説明も（Nikkei）"
+- date: "2026.03"
   title: "A first-author paper was presented at 言語処理学会年次大会 (Oral Presentation) and won the Outstanding Paper Award🎉."
-  detail: 
+  detail:
     - publication_id: "nlp2026-medvlm"
 - date: "2025.10"
-  title: "A first-author paper was presented at 医療画像情報学会, and won the Best Research Presentation Award🎉."
-  detail: 
+  title: "A first-author paper was presented at 医用画像情報学会, and won the Best Research Presentation Award🎉."
+  detail:
     - publication_id: "mii2025-medvlm"
 - date: "2025.08"
-  title: "Two co-author papers was presented at MIRU2025 in oral session, and one won the Student Encouragement Award🎉."
+  title: "Two co-author papers were presented at MIRU2025 in oral session, and one won the Student Encouragement Award🎉."
   detail: 
     - publication_id: "miru2025-vl-qa"
     - publication_id: "miru2025-multimodal"
